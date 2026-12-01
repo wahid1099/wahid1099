@@ -25,17 +25,12 @@
 
 ## 💫 About Me
 
-<img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/216655848-eabbccdf-54a4-4f84-9d8e-0c7ec2fbe8d5.gif"/>
-
 - 🏆 **NASA Space Apps Challenge winner** with [AirQuest Nexus](https://github.com/wahid1099/AirQuest-Nexus)
 - 🧱 Build **multi-tenant SaaS backends**, AI products and cloud-native systems end to end
 - 🧠 Ship **deep learning** for medical imaging & agriculture (Knee OA, weed detection)
 - ☁️ Learning deeper: **AWS, Kubernetes, System Design, DevOps**
 - 💬 Ask me about **TypeScript • Node.js • Python • FastAPI • Django • AWS • Docker • ML**
 - 📝 Portfolio: [swe-wahid-1099.netlify.app](https://swe-wahid-1099.netlify.app/) · [eng-wahid-portfoliio.netlify.app](https://eng-wahid-portfoliio.netlify.app/)
-
-<br clear="right"/>
-
 ---
 
 ## 🚀 Featured Projects
