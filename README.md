@@ -36,13 +36,11 @@ I design **backends that scale**, ship **AI features that users touch**, and run
 
 ### ⚡ Highlights
 
-| | |
-|:-:|:--|
-| 🏆 | **NASA Space Apps Challenge winner** |
-| 🚀 | **90+ deployed projects** with live demos |
-| 🏫 | Built a **multi-tenant SaaS** end to end |
-| 🧠 | **Medical-imaging DL** research (Knee OA) |
-| 📜 | Recommended by **Programming Hero** & **Phitron** |
+- 🏆 **NASA Space Apps Challenge winner**
+- 🚀 **90+ deployed projects** with live demos
+- 🏫 Built a **multi-tenant SaaS** end to end
+- 🧠 **Medical-imaging DL** research (Knee OA)
+- 📜 Recommended by **Programming Hero** & **Phitron**
 
 </td>
 </tr>
@@ -56,7 +54,9 @@ I design **backends that scale**, ship **AI features that users touch**, and run
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/wahid1099/AirQuest-Nexus"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B3D91,100:FC3D21&height=70&text=AirQuest%20Nexus&fontSize=26&fontColor=ffffff" width="100%"/></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B3D91,100:FC3D21&height=8" width="100%"/>
+
+### [AirQuest Nexus](https://github.com/wahid1099/AirQuest-Nexus)
 
 **🏆 NASA Space Apps Challenge winner.** Educational game that turns NASA POWER, MERRA-2 and MODIS air-quality data into interactive environmental missions.
 
@@ -67,7 +67,9 @@ I design **backends that scale**, ship **AI features that users touch**, and run
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/wahid1099/Multi-tenancy-School-Management-System-Backend"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:11998E,100:38EF7D&height=70&text=Multi-Tenant%20School%20SaaS&fontSize=26&fontColor=ffffff" width="100%"/></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:11998E,100:38EF7D&height=8" width="100%"/>
+
+### [Multi-Tenant School SaaS](https://github.com/wahid1099/Multi-tenancy-School-Management-System-Backend)
 
 Every school is an isolated tenant on its own subdomain. JWT with refresh tokens, role-based access for 5 roles, subscription plans.
 
@@ -80,7 +82,9 @@ Every school is an isolated tenant on its own subdomain. JWT with refresh tokens
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/wahid1099/koa-detection"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:8E2DE2,100:4A00E0&height=70&text=Knee%20OA%20Detection&fontSize=26&fontColor=ffffff" width="100%"/></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8E2DE2,100:4A00E0&height=8" width="100%"/>
+
+### [Knee OA Detection](https://github.com/wahid1099/koa-detection)
 
 Attention-enhanced EfficientNet with label refinement that grades knee osteoarthritis from X-rays. Research models, web app and mobile app.
 
@@ -91,7 +95,9 @@ Attention-enhanced EfficientNet with label refinement that grades knee osteoarth
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/wahid1099/weed_detection_iot_ml"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:56AB2F,100:A8E063&height=70&text=Smart%20Farm%20IoT&fontSize=26&fontColor=ffffff" width="100%"/></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:56AB2F,100:A8E063&height=8" width="100%"/>
+
+### [Smart Farm IoT](https://github.com/wahid1099/weed_detection_iot_ml)
 
 IoT smart-farming app with real-time sensor monitoring and ML weed detection served from an ONNX model backend.
 
@@ -104,7 +110,9 @@ IoT smart-farming app with real-time sensor monitoring and ML weed detection ser
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/wahid1099/nexus-technology"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F857A6,100:FF5858&height=70&text=Nexa%20AI%20Support&fontSize=26&fontColor=ffffff" width="100%"/></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F857A6,100:FF5858&height=8" width="100%"/>
+
+### [Nexa AI Support](https://github.com/wahid1099/nexus-technology)
 
 AI customer-support workspace: reads customer intent, drafts the right reply, and keeps the whole conversation in one inbox.
 
@@ -115,7 +123,9 @@ AI customer-support workspace: reads customer intent, drafts the right reply, an
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/wahid1099/Containerized-Linux-System-Monitoring-Platform"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:2193B0,100:6DD5ED&height=70&text=Linux%20Monitoring&fontSize=26&fontColor=ffffff" width="100%"/></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2193B0,100:6DD5ED&height=8" width="100%"/>
+
+### [Linux Monitoring](https://github.com/wahid1099/Containerized-Linux-System-Monitoring-Platform)
 
 Two-container platform: a Flask API collects live CPU, RAM, disk and network metrics; NGINX serves a real-time dashboard.
 
