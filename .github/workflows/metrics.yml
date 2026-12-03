@@ -1,0 +1,45 @@
+name: Metrics
+
+on:
+  schedule: # daily at 20:00 UTC
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Isometric calendar + languages
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          filename: metrics/overview.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: wahid1099
+          base: ""
+          config_timezone: Asia/Dhaka
+          config_animations: yes
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_details: percentage
+          plugin_languages_colors: github
+
+      - name: Coding habits charts
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          filename: metrics/habits.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: wahid1099
+          base: ""
+          config_timezone: Asia/Dhaka
+          config_animations: yes
+          plugin_habits: yes
+          plugin_habits_charts: yes
+          plugin_habits_charts_type: graph
+          plugin_habits_trim: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 30
