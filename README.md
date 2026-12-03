@@ -185,6 +185,18 @@ Two-container platform: a Flask API collects live CPU, RAM, disk and network met
   <img width="70%" src="https://streak-stats.demolab.com/?user=wahid1099&theme=tokyonight&hide_border=true"/>
 </p>
 
+### 🏙️ Contribution City
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wahid1099/wahid1099/main/profile-3d-contrib/profile-night-green.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wahid1099/wahid1099/main/profile-3d-contrib/profile-green.svg"/>
+    <img alt="3D contribution city" src="https://raw.githubusercontent.com/wahid1099/wahid1099/main/profile-3d-contrib/profile-night-green.svg"/>
+  </picture>
+</p>
+
+### 🐍 Contribution Snake
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wahid1099/wahid1099/output/github-contribution-grid-snake-dark.svg"/>
