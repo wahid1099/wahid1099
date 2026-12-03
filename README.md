@@ -191,13 +191,17 @@ Two-container platform: a Flask API collects live CPU, RAM, disk and network met
   <img width="70%" src="https://streak-stats.demolab.com/?user=wahid1099&theme=tokyonight&hide_border=true"/>
 </p>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=wahid1099&theme=github-dark&style=aura" width="100%" alt="Animated contribution heatmap"/>
+</p>
+
 ### 🏙️ Contribution City
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wahid1099/wahid1099/main/profile-3d-contrib/profile-night-green.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wahid1099/wahid1099/main/profile-3d-contrib/profile-green.svg"/>
-    <img alt="3D contribution city" src="https://raw.githubusercontent.com/wahid1099/wahid1099/main/profile-3d-contrib/profile-night-green.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wahid1099/wahid1099/main/profile-3d-contrib/profile-night-rainbow.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wahid1099/wahid1099/main/profile-3d-contrib/profile-green-animate.svg"/>
+    <img alt="3D contribution city" src="https://raw.githubusercontent.com/wahid1099/wahid1099/main/profile-3d-contrib/profile-night-rainbow.svg"/>
   </picture>
 </p>
 
