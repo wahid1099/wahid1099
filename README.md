@@ -14,7 +14,9 @@
   <a href="https://medium.com/@wahidahmed890"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
 </p>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/wahid1099"><img src="https://www.gitskins.com/api/section/hero?username=wahid1099&theme=github-dark&style=aura" width="100%" alt="Md Wahid profile card"/></a>
+</p>
 
 <table align="center">
 <tr>
@@ -176,6 +178,10 @@ Two-container platform: a Flask API collects live CPU, RAM, disk and network met
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F5FF,50:7B68EE,100:FF6EC7&height=3" width="100%"/>
 
 ## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=wahid1099&theme=github-dark&style=aura" width="100%" alt="GitHub stats"/>
+</p>
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wahid1099&theme=tokyonight"/>
